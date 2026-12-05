@@ -1,0 +1,370 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #202124;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+    padding: 25px;
+}
+
+nav a {
+    color: #202124;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main Search Container */
+.search-container {
+    text-align: center;
+    margin-top: 120px;
+    padding: 0 15px;
+}
+
+/* Google Logo */
+.logo {
+    font-size: 85px;
+    color: #4285f4;
+    margin-bottom: 30px;
+    font-weight: 500;
+    letter-spacing: -4px;
+}
+
+/* Image Search Subtitle */
+.page-subtitle {
+    color: #4285f4;
+    font-size: 18px;
+    margin-top: -25px;
+    margin-bottom: 25px;
+}
+
+/* Search Input */
+.search-box {
+    width: 580px;
+    max-width: 90%;
+    padding: 15px 22px;
+    border: 1px solid #dfe1e5;
+    border-radius: 30px;
+    font-size: 16px;
+    outline: none;
+    transition: box-shadow 0.2s;
+}
+
+.search-box:hover,
+.search-box:focus {
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.25);
+    border-color: transparent;
+}
+
+/* Search Buttons */
+.buttons {
+    margin-top: 30px;
+}
+
+.buttons button {
+    padding: 11px 18px;
+    margin: 5px;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    background: #f8f9fa;
+    color: #202124;
+    font-size: 14px;
+    cursor: pointer;
+    transition: border 0.2s, box-shadow 0.2s;
+}
+
+.buttons button:hover {
+    border-color: #dadce0;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .search-container {
+        margin-top: 100px;
+    }
+
+    .logo {
+        font-size: 65px;
+    }
+
+    nav {
+        padding: 20px 15px;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .buttons button {
+        margin: 5px 2px;
+    }
+}
+
+/* =================================
+   GENERAL SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #202124;
+}
+
+/* =================================
+   NAVIGATION
+================================= */
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+    padding: 25px;
+}
+
+nav a {
+    color: #202124;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* =================================
+   GOOGLE SEARCH MAIN PAGE
+================================= */
+
+.search-container {
+    text-align: center;
+    margin-top: 120px;
+    padding: 0 15px;
+}
+
+/* GOOGLE LOGO */
+
+.logo {
+    font-size: 85px;
+    color: #4285f4;
+    margin-bottom: 30px;
+    font-weight: 500;
+    letter-spacing: -4px;
+}
+
+/* IMAGE SEARCH SUBTITLE */
+
+.page-subtitle {
+    color: #4285f4;
+    font-size: 18px;
+    margin-top: -25px;
+    margin-bottom: 25px;
+}
+
+/* =================================
+   SEARCH INPUT
+================================= */
+
+.search-box {
+    width: 580px;
+    max-width: 90%;
+    padding: 15px 22px;
+    border: 1px solid #dfe1e5;
+    border-radius: 30px;
+    font-size: 16px;
+    outline: none;
+    transition: box-shadow 0.2s;
+}
+
+.search-box:hover,
+.search-box:focus {
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.25);
+    border-color: transparent;
+}
+
+/* =================================
+   SEARCH BUTTONS
+================================= */
+
+.buttons {
+    margin-top: 30px;
+}
+
+.buttons button {
+    padding: 11px 18px;
+    margin: 5px;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    background: #f8f9fa;
+    color: #202124;
+    font-size: 14px;
+    cursor: pointer;
+    transition: border 0.2s, box-shadow 0.2s;
+}
+
+.buttons button:hover {
+    border-color: #dadce0;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+}
+
+/* =================================
+   ADVANCED SEARCH HEADER
+================================= */
+
+.advanced-header {
+    padding: 25px 40px;
+    border-bottom: 1px solid #ebebeb;
+}
+
+.advanced-header h2 {
+    color: #d93025;
+    font-size: 21px;
+    font-weight: 400;
+}
+
+/* =================================
+   ADVANCED SEARCH CONTAINER
+================================= */
+
+.advanced-container {
+    max-width: 850px;
+    margin: 40px;
+}
+
+.advanced-container h3 {
+    font-size: 17px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+/* =================================
+   ADVANCED SEARCH FIELDS
+================================= */
+
+.advanced-field {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 20px;
+}
+
+.advanced-field label {
+    width: 220px;
+    font-size: 14px;
+}
+
+.advanced-field input {
+    flex: 1;
+    padding: 9px 10px;
+    border: 1px solid #d9d9d9;
+    border-radius: 2px;
+    font-size: 14px;
+    outline: none;
+}
+
+.advanced-field input:focus {
+    border-color: #4285f4;
+}
+
+/* =================================
+   ADVANCED SEARCH BUTTON
+================================= */
+
+.advanced-button {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 30px;
+}
+
+.advanced-button button {
+    background: #4285f4;
+    color: white;
+    border: 1px solid #3079ed;
+    border-radius: 3px;
+    padding: 10px 16px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.advanced-button button:hover {
+    background: #357ae8;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 600px) {
+
+    .search-container {
+        margin-top: 100px;
+    }
+
+    .logo {
+        font-size: 65px;
+    }
+
+    nav {
+        padding: 20px 15px;
+        gap: 15px;
+    }
+
+    .search-box {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .buttons button {
+        margin: 5px 2px;
+    }
+
+    .advanced-header {
+        padding: 20px 15px;
+    }
+
+    .advanced-container {
+        margin: 25px 15px;
+    }
+
+    .advanced-field {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .advanced-field label {
+        width: 100%;
+    }
+
+    .advanced-field input {
+        width: 100%;
+    }
+
+    .advanced-button {
+        justify-content: flex-start;
+    }
+}
